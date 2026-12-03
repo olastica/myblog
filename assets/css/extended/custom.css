@@ -1,4 +1,3 @@
-/* Footer sizes to its content instead of an assumed fixed height */
 body {
   display: flex;
   flex-direction: column;
@@ -6,6 +5,47 @@ body {
 }
 
 .main {
-  flex: 1;
+  flex: 1 0 auto;
+  width: 100%;          /* stop content from setting the page width */
   min-height: auto;
+}
+
+/* Keep long code and tables scrolling inside their box, not widening the page */
+.post-content pre,
+.post-content table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Header: name on the left, theme toggle and menu on the right */
+.nav .logo {
+  flex: 1 0 auto;               /* the logo row fills the available width */
+}
+
+.nav .logo-switches {
+  margin-inline-start: auto;    /* pushes the ☀ toggle to the far right */
+}
+
+/* Header: menu aligns right when it wraps onto its own line */
+#menu {
+  margin-inline-start: auto;
+}
+
+/* Mobile: title left, theme toggle right, on one line */
+@media (max-width: 768px) {
+  .header-nav .logo {
+    flex: 1 0 100%;                  /* logo row takes the whole first line */
+    flex-wrap: nowrap;               /* never push the toggle onto a new line */
+    justify-content: space-between;  /* title at the left, toggle at the right */
+  }
+
+  .header-nav .logo a {
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .header-nav .logo-switches {
+    flex-shrink: 0;
+  }
 }
