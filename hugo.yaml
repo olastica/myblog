@@ -1,0 +1,81 @@
+baseURL: "https://blog.localmandev.com/"
+languageCode: "en-gb"
+title: "Olasunkanmi Ogidan | Security Notes"
+theme: PaperMod
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+
+pagination:
+  pagerSize: 10
+  
+taxonomies:
+  category: categories
+  tag: tags
+  series: series
+
+params:
+  env: production
+  description: "Blue team, purple team and home lab write-ups"
+  author: "Olasunkanmi Ogidan"
+  defaultTheme: auto          # follows the reader's light/dark preference
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowShareButtons: false
+  comments: false             # set to true after Giscus is configured
+  assets:
+    disableFingerprinting: false
+  footer:
+    text: "Views are my own and do not represent my employer. All testing performed in my personal lab."
+  editPost:
+    URL: "https://github.com/olastica/myblog/edit/main/content"
+    Text: "Suggest a correction"
+    appendFilePath: true
+
+  homeInfoParams:
+    Title: "Hi, I'm Ola 👋"
+    Content: "Cybersecurity analyst writing about detection engineering, threat hunting and adversary emulation from my home lab."
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/olastica"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/stephenogidan"
+    - name: rss
+      url: "/index.xml"
+
+menu:
+  main:
+    - name: Posts
+      url: /posts/
+      weight: 1
+    - name: Projects
+      url: /projects/
+      weight: 2
+    - name: Archives
+      url: /archives/
+      weight: 3
+    - name: Tags
+      url: /tags/
+      weight: 4
+    - name: About
+      url: /about/
+      weight: 5
+    - name: Search
+      url: /search/
+      weight: 6
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON        # needed for the search page
+
+markup:
+  highlight:
+    noClasses: false
+    lineNos: false

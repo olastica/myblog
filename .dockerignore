@@ -1,0 +1,7 @@
+.git
+public/
+resources/_gen/
+.hugo_build.lock
+.env
+*.md.bak
+TAXONOMY.md

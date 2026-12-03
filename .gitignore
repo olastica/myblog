@@ -1,0 +1,28 @@
+# Hugo build output (Coolify builds the site itself)
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Secrets and local config (never commit)
+.env
+.env.*
+*.key
+*.pem
+
+# Downloads and archives
+*.deb
+*.zip
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Optional: keep the taxonomy reference private
+TAXONOMY.md
