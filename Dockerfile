@@ -1,4 +1,10 @@
-FROM hugomods/hugo:exts AS build
+FROM alpine:3 AS build
+ARG HUGO_VERSION=0.171.0
+ARG TARGETARCH
+RUN apk add --no-cache curl ca-certificates \
+ && curl -fsSL "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-${TARGETARCH}.tar.gz" \
+    | tar -xz -C /usr/local/bin hugo \
+ && hugo version
 WORKDIR /src
 COPY . .
 RUN hugo --minify --gc
