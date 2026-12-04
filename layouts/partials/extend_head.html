@@ -3,3 +3,11 @@
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+
+{{- if hugo.IsProduction }}
+<script defer
+    src="https://analytics.localmandev.com/script.js"
+    data-website-id="21d27f6c-fbdc-4586-b61e-a18d3098ca63"
+    data-domains="blog.localmandev.com"
+    data-do-not-track="true"></script>
+{{- end }}
