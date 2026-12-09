@@ -50,3 +50,13 @@ body {
     flex-shrink: 0;
   }
 }
+
+/* Giscus: full width, no border (replaces giscus.app/default.css, which the CSP blocks) */
+.giscus,
+.giscus-frame {
+  width: 100%;
+}
+
+.giscus-frame {
+  border: none;
+}
