@@ -11,6 +11,8 @@ This site uses self-hosted, cookie-free analytics ([Umami](https://umami.is/)) t
 
 The site is static, with no accounts, forms or tracking pixels.
 
+Comments are powered by giscus and stored in GitHub Discussions. Commenting requires a GitHub account and is subject to GitHub's privacy policy.
+
 ## Contact
 
 Found a security issue on this site? See [security.txt](/.well-known/security.txt).

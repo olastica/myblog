@@ -21,7 +21,7 @@ params:
   env: production
   description: "Blue team, purple team and home lab write-ups"
   author: "Olasunkanmi Ogidan"
-  defaultTheme: auto          # follows the reader's light/dark preference
+  defaultTheme: auto
   ShowReadingTime: true
   ShowCodeCopyButtons: true
   ShowToc: true
@@ -29,7 +29,7 @@ params:
   ShowPostNavLinks: true
   ShowBreadCrumbs: true
   ShowShareButtons: false
-  comments: false             # set to true after Giscus is configured
+  comments: true
   label:
     text: "Ola Ogidan"
   assets:

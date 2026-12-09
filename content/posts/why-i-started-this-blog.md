@@ -69,7 +69,7 @@ Some posts will be hands-on technical walkthroughs, others will be practical not
 
 This blog is my public notebook: a place to document what I learn, test what I think I know, and work steadily towards building defensive tools of my own. I expect to get things wrong sometimes, and that's part of the point.
 
-If you spot a mistake or know a better approach, I'd genuinely like to hear about it. Every post has a **Suggest a correction** link, and you can find me on [GitHub](https://github.com/olastica) and [LinkedIn](https://www.linkedin.com/in/stephenogidan). To follow along, subscribe via [RSS](/index.xml).
+If you spot a mistake or know a better approach, I'd genuinely like to hear about it. Every post has a **Suggest a correction** link, you can leave a comment below, and you can find me on [GitHub](https://github.com/olastica) and [LinkedIn](https://www.linkedin.com/in/stephenogidan). To follow along, subscribe via [RSS](/index.xml).
 
 Next up: a detailed walkthrough of how I built and hardened this blog, including the configurations, the trade-offs, and why the security headers score an A rather than an A+.
 
