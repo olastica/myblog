@@ -3,7 +3,6 @@ title: "Projects"
 description: "Open-source tools, detection rules and lab builds"
 ShowToc: false
 ShowReadingTime: false
-ShowBreadCrumbs: false
 comments: false
 ---
 
@@ -17,7 +16,7 @@ Blue/purple team lab with Active Directory, Sysmon, a SIEM and adversary emulati
 ### 🔎 Detection Rules
 Sigma rules mapped to MITRE ATT&CK, tested against my lab.
 **Stack:** Sigma · KQL · SPL
-[GitHub](https://github.com/olastica/detections)
+[GitHub](https://github.com/olastica/gcc-professional-services-cti)
 
 ### 📝 This Blog
 Hardened Hugo site, self-hosted on Coolify with security headers and a strict CSP.

@@ -19,7 +19,7 @@ copyright: "© 2026 Olasunkanmi Ogidan"
 
 params:
   env: production
-  description: "Blue team, purple team and home lab write-ups"
+  description: "Threat intelligence, vulnerability management, risk assessment, detection and home lab write-ups by cybersecurity analyst Olasunkanmi Ogidan."
   author: "Olasunkanmi Ogidan"
   defaultTheme: auto
   ShowReadingTime: true
@@ -43,8 +43,10 @@ params:
 
   homeInfoParams:
     Title: "Hi, I'm Ola 👋"
-    Content: "Cybersecurity analyst writing about detection engineering, threat hunting and adversary emulation from my home lab."
-
+    Content: >
+      Cybersecurity analyst focused on threat intelligence, vulnerability management
+      and risk assessment. Notes from real work and my home lab on detection, response,
+      risk, and the defensive tools I'm building along the way.
   socialIcons:
     - name: github
       url: "https://github.com/olastica"

@@ -16,7 +16,7 @@ Cybersecurity never stands still. Like much of computer science, it changes ever
 
 As a cybersecurity analyst, I see this every day. My work centres on threat intelligence and vulnerability management: tracking what adversaries are doing, understanding which weaknesses matter most, and closing the gaps before they can be exploited. Doing that well means more than knowing today's tools. It means understanding how attacks work, how to detect them, and how to explain risk in terms the business can act on.
 
-Computers have always been my hobby. I enjoy understanding how things work, and I have a natural eye for detail, the kind of attention that notices when something doesn't look quite right. Learning Python gave me a way to turn that curiosity into tools of my own. Security brought it all together: I'd much rather be on the side that protects systems and the people who rely on them than on the side that breaks them.
+Computing has always been my hobby, especially the software side: understanding how programs work, how systems fit together and what happens when they break. I have a natural eye for detail, the kind of attention that notices when something doesn't look quite right. Learning Python gave me a way to turn that curiosity into tools of my own. Security brought it all together: I'd much rather be on the side that protects systems and the people who rely on them than on the side that breaks them.
 
 So I'm investing in my development, both professionally and personally. My long-term goal is to build defensive tools of my own: to gain the depth of knowledge needed to turn what I learn about attackers into practical tools that help protect systems. This blog is part of that journey.
 
