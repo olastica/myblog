@@ -1,7 +1,7 @@
 ---
 title: "Hardening a Self-Hosted Blog, Part 1: Build & Deploy"
 date: 2026-12-14T22:45:00Z
-draft: true
+draft: false
 description: "The design choices, architecture and reproducible Docker build behind this self-hosted Hugo blog."
 categories: ["Home Lab"]
 tags: ["hugo", "docker", "coolify", "traefik"]
