@@ -105,4 +105,4 @@ Pinning `HUGO_VERSION` fixed it. My PC and the server now build with exactly the
 
 The blog now has a solid foundation. It's a static site with no database or admin panel, built by a pinned, checksum-verified pipeline, and deployed automatically on every push. The final container holds nothing but nginx and HTML.
 
-A good build is only half the job, though. In **Part 2: Hardening & Verification**, I'll cover what sits around it: security headers and the Content Security Policy, TLS, closing unnecessary ports on the server, privacy-friendly analytics, backups, and the mistakes I made along the way.
+A good build is only half the job, though. In [Part 2: Hardening & Verification](/posts/hardening-blog-part-2-hardening-verification/), I'll cover what sits around it: security headers and the Content Security Policy, TLS, closing unnecessary ports on the server, privacy-friendly analytics, backups, and the mistakes I made along the way.
