@@ -263,7 +263,7 @@ The build verifies Hugo's download against its checksum, but the checksum file c
 | Security headers on static files | Fixed, and verified with `curl` |
 | Backups | Daily, off-site, 100% success rate so far |
 
-Scores are only part of the story. A grade tells you something passed, not what was checked or what still needs attention. In **Part 3**, I'll go through both reports line by line: what each section means, why the grade is what it is, and what's worth acting on.
+Scores are only part of the story. A grade tells you something passed, not what was checked or what still needs attention. In [Part 3](/posts/hardening-blog-part-3-reading-scan-results/), I'll go through both reports line by line: what each section means, why the grade is what it is, and what's worth acting on.
 
 ### What's next
 
@@ -271,7 +271,7 @@ There's still work to do, and I'd rather list it than pretend otherwise:
 
 - **Replace `'unsafe-inline'`** in the CSP with a hash for the theme script, to earn the A+ on headers.
 - **Restrict TLS 1.2** to the stronger cipher suites.
-- **Add a DNS CAA record**, so only Let's Encrypt can issue certificates for the domain.
+- ~~Add a DNS CAA record~~ **Done**, see [Part 3](/posts/hardening-blog-part-3-reading-scan-results/), so only Let's Encrypt can issue certificates for the domain.
 - **Test a full restore** from backup.
 
 When each is done, I'll update this post. If you spot something I've missed, use the **Suggest a correction** link or leave a comment below.
