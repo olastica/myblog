@@ -1,5 +1,5 @@
 ---
-title: "Hardening a Self-Hosted Blog, Part 2: Hardening & Verification"
+title: "Hardening a Self-Hosted Blog, Part 2: Hardening and Verification"
 date: 2026-12-15T19:30:00Z
 draft: false
 description: "Security headers, the Content Security Policy, TLS, firewall rules, privacy-friendly analytics, backups, and the lessons learned hardening this blog."
