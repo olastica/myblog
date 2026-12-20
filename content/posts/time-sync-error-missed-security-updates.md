@@ -189,7 +189,7 @@ A normal run takes seconds. If it ever hangs again, systemd stops it after 30 mi
 
 I built a small monitor that runs hourly on the server and checks how long it's been since the last successful update, whether an update process has been running too long, the clock offset, and whether a reboot is pending. It sends the results to a separate hosting provider, which emails me if something is wrong, **or if the reports stop arriving at all**. It also sends a summary every Monday, so if the monitor itself breaks, the silence is noticeable.
 
-Building it, including a false alarm it raised on its first run, is the subject of the next post.
+Building it, including a false alarm it raised on its first run, is the subject of [the next post](/posts/building-server-health-monitor/).
 
 ### 4. A fuller compromise check
 
